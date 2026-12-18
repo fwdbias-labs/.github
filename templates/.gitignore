@@ -1,0 +1,75 @@
+# FWDBIAS Labs - Standard Clean-Room .gitignore
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+token.json
+secrets.json
+
+# AI Agent & Editor Local State
+.cursor/
+.claude/
+.gemini/
+.agent/
+.agents/
+.aider*
+.codex/
+CLAUDE.local.md
+GEMINI.local.md
+
+# Local Scratch, Caches & Temp Outputs
+scratch/
+tmp/
+temp/
+*.tmp
+*.bak
+*.log
+
+# OS & Filesystem Cruft
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Node / JS / TS
+node_modules/
+.next/
+.turbo/
+.cache/
+
+# Rust / C++ / Audio Plugin Builds
+target/
+cmake-build-*/
+Builds/
+*.o
+*.obj
+*.dylib
+*.so
+*.dll
+
+# DAW / Audio Project Temp Files
+*.rpp-bak
+*.rpp-undo
+*.reapeaks
+Audio Files/
+Peaks/
